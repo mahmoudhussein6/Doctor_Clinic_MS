@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  /* Override teal colors to map to the custom ophthalmology blue palette */
+  --color-teal-500: #1591DC;
+  --color-teal-400: #4BB8FA;
+  --color-teal-300: #C4E2F5;
+  --color-teal-600: #2C5EAD;
+  
+  /* Custom shades for smooth transitions */
+  --color-teal-450: #2EA2F2;
+  --color-teal-350: #88D0FC;
+  --color-teal-200: #D8EDFA;
+
+  /* Custom utility variables */
+  --background-glass: rgba(15, 23, 42, 0.45);
+}
+
+@utility glass-panel {
+  background-color: var(--background-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+html {
+  overflow-x: hidden;
+}
+
